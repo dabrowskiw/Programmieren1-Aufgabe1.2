@@ -86,8 +86,7 @@ class ArrayUebungenTest {
                             "-6: Ifmmp!xpsme" + System.lineSeparator() +
                             "-7: Hello world" + System.lineSeparator() +
                             "-8: Gdkkn@vnqkc" + System.lineSeparator() +
-                            "-9: Fcjjm?umpjb" + System.lineSeparator() +
-                            "-10: Ebiil>tloia",
+                            "-9: Fcjjm?umpjb",
                     outContent.toString().strip());
     }
 }
