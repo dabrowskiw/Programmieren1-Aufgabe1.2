@@ -65,11 +65,11 @@ sollte also ausgeben:
 
 Versuchen Sie, mit dieser Methode, den folgenden Chiffretext zu entschlüsseln:
 
-Zwkohkksywgv32Lbw2zstwg2wl2ywluzsxxm2?2hxxwglbuzmebuz2owklmwzwg2Lbw2cwmsm>2pbw2Skksrl2xngdmbhgbwkwg>2ngv2döggwg2vsfbm2gümsebuzw2Vbgyw2mng@2Buz2yksmnebwkw3
+Zwjngjjsywfv32Kaw2zstwf2wk2ywkuzsxxl2?2gxxwfkauzldauz2nwjklwzwf2Kaw2bwlrl>2oaw2Sjjsqk2xmfclagfawjwf>2mfv2cöffwf2vseal2fülrdauzw2Vafyw2lmf@2Auz2yjslmdawjw3
 
 Sie können diesen wie folgt in ein `char[]` umwandeln:
 
 ```java
-String chiffretextString = "Zwkohkksywgv32Lbw2zstwg2wl2ywluzsxxm2?2hxxwglbuzmebuz2owklmwzwg2Lbw2cwmsm>2pbw2Skksrl2xngdmbhgbwkwg>2ngv2döggwg2vsfbm2gümsebuzw2Vbgyw2mng@2Buz2yksmnebwkw3";
+String chiffretextString = "Zwjngjjsywfv32Kaw2zstwf2wk2ywkuzsxxl2?2gxxwfkauzldauz2nwjklwzwf2Kaw2bwlrl>2oaw2Sjjsqk2xmfclagfawjwf>2mfv2cöffwf2vseal2fülrdauzw2Vafyw2lmf@2Auz2yjslmdawjw3";
 char[] chiffretext = chiffretextString.toCharArray();
 ```
